@@ -1355,6 +1355,13 @@ color: white;
     margin-bottom: 12px;
 }
 
+.cardMeta {
+    color: #555;
+    font-size: 13px;
+    line-height: 20px;
+    margin: -4px 0 14px;
+}
+
 .cardLink {
     color: #111;
     font-size: 13px;
