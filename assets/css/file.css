@@ -293,7 +293,8 @@ a{
     grid-template-columns: minmax(0, 1.02fr) minmax(360px, .98fr);
     gap: 58px;
 }
-.aboutText h1{
+.aboutText h1,
+.aboutText h2{
     max-width: 620px;
     font-size: 42px;
     line-height: 52px;
@@ -428,7 +429,8 @@ a{
     
     padding: 60px 0;
 }
-.service h1{
+.service h1,
+.service > h2{
     text-align: center;
     color: #464646;
 }
@@ -555,7 +557,8 @@ a{
     
     padding: 60px 0;
 }
-.projects h1{
+.projects h1,
+.projects > h2{
     text-transform: capitalize;
 }
 .projects hr{
@@ -724,7 +727,8 @@ color: white;
     
     padding: 60px 0;
 }
-.choose h1{
+.choose h1,
+.choose > h2{
     text-align: left;
 }
 .choose hr{
@@ -837,6 +841,12 @@ color: white;
 .clients{
     width: 50%;
     padding: 20px;
+}
+
+.getTouch > h2,
+.clients > h2{
+    font-size: 32px;
+    line-height: 42px;
 }
 .clients .owl-stage-outer{
     margin-top: 30px;
@@ -1077,6 +1087,7 @@ color: white;
     color: #111;
     font-weight: 600;
     text-decoration: underline;
+    overflow-wrap: anywhere;
 }
 
 .directEmail a:hover {
@@ -1091,6 +1102,32 @@ color: white;
     color: #555;
     font-size: 15px;
     line-height: 28px;
+}
+
+.serviceSummary{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 34px 28px;
+    margin-top: 54px;
+    text-align: left;
+}
+
+.serviceSummary > div{
+    border-top: 2px solid #111;
+    padding-top: 20px;
+}
+
+.serviceSummary h3{
+    color: #111;
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 10px;
+}
+
+.serviceSummary p{
+    color: #555;
+    font-size: 13px;
+    line-height: 24px;
 }
 
 .serviceParts .part{
@@ -1232,16 +1269,25 @@ color: white;
     padding: 70px 0;
 }
 
-.portfolioSection > h1 {
+ .portfolioSection > h1,
+ .portfolioSection > h2 {
     text-transform: capitalize;
 }
 
-.portfolioSection > hr {
-    width: 70px;
-    height: 5px;
-    background: black;
-    border: none;
-    margin-top: 5px;
+ .portfolioSection > hr {
+     width: 70px;
+     height: 5px;
+     background: black;
+     border: none;
+     margin-top: 5px;
+ }
+
+.portfolioIntro{
+    max-width: 900px;
+    margin: 22px 0 0;
+    color: #555;
+    font-size: 14px;
+    line-height: 27px;
 }
 
 .projectFilters {
@@ -1696,7 +1742,8 @@ color: white;
     padding: 86px 0;
 }
 
-.choose h1{
+.choose h1,
+.choose > h2{
     text-align: left;
     font-size: 42px;
     line-height: 52px;
@@ -1756,10 +1803,16 @@ color: white;
     margin-bottom: 0;
 }
 
-.chooseParts .part h1{
+.chooseParts .part h1,
+.chooseParts .part .statNumber{
     font-size: 42px;
     line-height: 46px;
     margin-bottom: 10px;
+}
+
+.chooseParts .part .statNumber{
+    display: block;
+    color: white;
 }
 
 .chooseParts .part h2{
@@ -1786,7 +1839,8 @@ color: white;
         padding: 64px 0;
     }
 
-    .choose h1{
+    .choose h1,
+    .choose > h2{
         text-align: left;
         font-size: 34px;
         line-height: 42px;
@@ -1939,8 +1993,9 @@ color: white;
     }
 
     .heroSection .textSection h1{
-        font-size: 40px;
-        line-height: 48px;
+        font-size: 36px;
+        line-height: 44px;
+        overflow-wrap: anywhere;
     }
 
     .heroSection .textSection p{
@@ -1971,6 +2026,26 @@ color: white;
 
 
 /* ----------------------------------------Responsive Mobile-----------------------------------------  */
+
+@media screen and (max-width: 912px){
+    .serviceSummary{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (max-width: 600px){
+    .serviceSummary{
+        grid-template-columns: 1fr;
+        gap: 28px;
+        margin-top: 42px;
+    }
+
+    .getTouch > h2,
+    .clients > h2{
+        font-size: 28px;
+        line-height: 36px;
+    }
+}
 
 
 
